@@ -1,0 +1,36 @@
+# Matplotlib configuration file to ensure consistent style across plots
+
+# Set the figure size
+figure.figsize : 20, 10
+
+# Set the font size for labels
+axes.labelsize : 16
+xtick.labelsize : 16
+ytick.labelsize : 16
+
+# Set the title size
+axes.titlesize : 24
+
+# Set the line width
+lines.linewidth : 2
+
+# Set the subplot adjustment
+figure.subplot.hspace : 1.25
+
+# Set the grid style
+axes.grid : False
+
+# Remove top and right spines
+axes.spines.top : False
+axes.spines.right : False
+
+# Set the legend style
+legend.fontsize : 16
+legend.loc : upper left
+legend.frameon : False
+
+# Set the ax.text fontsize
+font.size: 16
+
+# Set the fontsize of a fig.subtitle
+figure.titlesize : 24

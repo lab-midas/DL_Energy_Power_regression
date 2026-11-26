@@ -1,0 +1,52 @@
+{
+    "layout": {
+        "width": 1000,
+        "height": 500,
+        "autosize": true,
+        "font": {"size": 16},
+        "title": {
+            "font": {"size": 24},
+            "x": 0.5,
+            "xanchor": "center",
+            "yanchor": "top"
+        },
+        "legend": {
+            "font": {"size": 16},
+            "xanchor": "left",
+            "x": 1.05,
+            "y": 1,
+            "title": {"font": {"size": 24}}
+        },
+        "xaxis": {
+            "title": {
+                "font": {"size": 16},
+                "standoff": 20
+            },
+            "tickfont": {"size": 16},
+            "showgrid": false,
+            "showline": true,
+            "linecolor": "black",
+            "linewidth": 1,
+            "automargin": true,
+            "zeroline": false
+        },
+        "yaxis": {
+            "title": {
+                "font": {"size": 16},
+                "standoff": 20 
+            },
+            "tickfont": {"size": 16},
+            "showgrid": false,
+            "showline": true,
+            "linecolor": "black",
+            "linewidth": 1,
+            "automargin": true,
+            "zeroline": false
+        },
+        "plot_bgcolor": "white",
+        "paper_bgcolor": "white",
+        "hovermode": "closest",
+        "margin": {"l": 60, "r": 50, "t": 70, "b": 70},
+        "colorway": ["#636EFA", "#EF553B", "#00CC96", "#AB63FA", "#FFA15A"]
+    }
+}
