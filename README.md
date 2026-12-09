@@ -38,12 +38,12 @@ collected all observable variables and identified which meaningfully influence t
     - ⚡ **Determine power thresholds** for scanner modes (scanning, idle, ecopowermode): <br>
         - 📝 Run: `DL_Energy_Power_regression/Data preprocessing/Determine power threshold_opt/Determine_power_threshold.ipynb`
         - ✍️ Manually set the boundaries based on the power output.
-        - 💾 Create a CSV file named `powerboundries_scanner_mapping.csv` and save it in:  <br>
+        - 💾 Create a CSV file named `powerboundries_scanner_mapping.csv` and save it in: <br>
        `DL_Energy_Power_regression/Data storage Siemens/MRI data/powerboundries_scanner_mapping.csv`
     - 🐍 **Main preprocessing**:
         - Run the python file: <br>
         `DL_Energy_Power_regression/Data preprocessing/Data preprocessing_opt/data_preprocessing.py`
-    - 💾 Output: Data will be saved in `~DL_Energy_Power_regression/saved_datasets/preprocessing`
+    - 💾 Output: Data will be saved in `DL_Energy_Power_regression/saved_datasets/preprocessing`
 
 3. **🧠 Run the Transformer**
     - Train the Transformer to analyze the attention scores of the features
@@ -56,8 +56,9 @@ collected all observable variables and identified which meaningfully influence t
 4. **📊 Run the Attention & Performance Analysis**
    - ⚠️ Before running the analysis, make sure that the Hierarchical Transformer <br>
         has been trained and the corresponding model outputs have been saved.
-   - 📓 Run the following Jupyter Notebook to evaluate model performance and  <br>
-         analyze the attention mechanisms: `DL Energy Power regression/attention_analysis.ipynb`
+   - 📓 Run the following Jupyter Notebook to evaluate model performance, to <br>
+         analyze the attention mechanisms and to generate the plots for the <br>
+         publication: `DL Energy Power regression/attention_analysis.ipynb`
    - The notebook covers:
      - 📉 **Training performance:** Analyze training and cross-validation losses <br>
        across folds, epochs, and batches.

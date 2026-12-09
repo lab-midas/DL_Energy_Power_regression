@@ -40,7 +40,7 @@ relevant technical and energy data.
 ## 📁 Data Location
 
 - **Data Directory**:  
-  `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/`
+  - The raw data is not included in this repository and must be obtained separately.
 
 - **Raw Data** 🗄️  
   - Contains all data downloaded using the Half Automated Data Pulling Pipeline  
@@ -63,12 +63,12 @@ relevant technical and energy data.
 
 ## 🏃‍♂️ Preprocessing Workflow
 
-> *Note: This workflow focuses exclusively on the MRI data in `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data`.*
+> *Note: This workflow focuses exclusively on the MRI data in 
 
 1. **Determine Power Thresholds**  
    - Before running the main preprocessing pipeline, you must first identify <br>
    the power thresholds that distinguish different MRI scanner modes.
-   - Open and run: `MRI_data_analysis/Data preprocessing/Pipeline-V2/Determine power threshold_opt/Determine_power_threshold.ipynb`
+   - Open and run: `DL_Energy_Power_regression/Data preprocessing/Pipeline-V2/Determine power threshold_opt/Determine_power_threshold.ipynb`
    - Manually infer the power boundaries and save them as a CSV file.
    - Place the resulting `powerboundries_scanner_mapping.csv` in: <br>
      `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data`
@@ -81,7 +81,7 @@ relevant technical and energy data.
     - **Python Script**:  
     Best suited for automated, large-scale processing—ideal for use on a computing cluster. <br>  
     To run the script as a batch job, use the provided Slurm file: <br>   
-    `MRI_data_analysis/Data preprocessing/Pipeline-V2/Data preprocessing_opt/data_preprocessing.sbatch`
+    `DL_Energy_Power_regression/Data preprocessing/Pipeline-V2/Data preprocessing_opt/data_preprocessing.sbatch`
 
 
 ---
