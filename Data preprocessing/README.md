@@ -1,6 +1,6 @@
 # 🧹 Data Preprocessing
 
-This stage transforms the raw data into a structured, analysis-ready format.  
+This stage transforms the raw data into a structured, analysis-ready format. <br>
 It involves inferring the operational modes of each scanner and merging all <br>
 relevant CSV files into a single, coherent hierarchical DataFrame.
 
@@ -40,7 +40,7 @@ relevant technical and energy data.
 ## 📁 Data Location
 
 - **Data Directory**:  
-  `MRI_data_analysis/Data storage Siemens/Pipeline-V2`
+  `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/`
 
 - **Raw Data** 🗄️  
   - Contains all data downloaded using the Half Automated Data Pulling Pipeline  
@@ -63,7 +63,7 @@ relevant technical and energy data.
 
 ## 🏃‍♂️ Preprocessing Workflow
 
-> *Note: This workflow focuses exclusively on the MRI data in `MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data`.*
+> *Note: This workflow focuses exclusively on the MRI data in `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data`.*
 
 1. **Determine Power Thresholds**  
    - Before running the main preprocessing pipeline, you must first identify <br>
@@ -71,7 +71,7 @@ relevant technical and energy data.
    - Open and run: `MRI_data_analysis/Data preprocessing/Pipeline-V2/Determine power threshold_opt/Determine_power_threshold.ipynb`
    - Manually infer the power boundaries and save them as a CSV file.
    - Place the resulting `powerboundries_scanner_mapping.csv` in: <br>
-     `MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data/`
+     `/mnt/ceph/vol_05_share_02/share/raraabf1/PhD/Repositories/Sustainability/MRI_data_analysis/Data storage Siemens/Pipeline-V2/MRI data`
 
 2. **Run the Preprocessing**  
    - You can preprocess the data using either the Jupyter notebook or the Python script:
@@ -93,7 +93,8 @@ MRI scanners operate in several modes, each with distinct power consumption patt
 - 🧲 **Scanning Mode**: Active image acquisition.
 
 The raw data **does not explicitly label** these modes.  
-To accurately preprocess and analyze the data, we must infer the current mode by analyzing the **Total Active Power (kW)** over time.
+To accurately preprocess and analyze the data, we must infer the current mode <br>
+by analyzing the **Total Active Power (kW)** over time.
 
 ### 🧠 How Are Modes Inferred?
 

@@ -1,4 +1,4 @@
-## 🎨 Stylesheets
+# 🎨 Stylesheets
 
 This folder contains stylesheets for visualizing data with **matplotlib** and **plotly**:
 

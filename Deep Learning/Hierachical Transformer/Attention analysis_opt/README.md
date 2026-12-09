@@ -1,4 +1,4 @@
-## 📊 Attention & Performance Analysis of the Hierarchical Transformer
+# 📊 Attention & Performance Analysis of the Hierarchical Transformer
 
 - 📈  **Evaluate model performance** by analyzing the training and cross-validation <br>
   loss across **every fold, epoch, and batch**. Additionally, examine the loss <br>

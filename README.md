@@ -36,22 +36,22 @@ collected all observable variables and identified which meaningfully influence t
 
 2. **🔧 Preprocessing**
     - ⚡ **Determine power thresholds** for scanner modes (scanning, idle, ecopowermode): <br>
-        - 📝 Run: `~/DL_Energy_Power_regression/Data preprocessing/Determine power threshold_opt/Determine_power_threshold.ipynb`
+        - 📝 Run: `DL_Energy_Power_regression/Data preprocessing/Determine power threshold_opt/Determine_power_threshold.ipynb`
         - ✍️ Manually set the boundaries based on the power output.
         - 💾 Create a CSV file named `powerboundries_scanner_mapping.csv` and save it in:  <br>
-       `~/DL_Energy_Power_regression/Data storage Siemens/MRI data/powerboundries_scanner_mapping.csv`
+       `DL_Energy_Power_regression/Data storage Siemens/MRI data/powerboundries_scanner_mapping.csv`
     - 🐍 **Main preprocessing**:
         - Run the python file: <br>
-        `~/DL_Energy_Power_regression/Data preprocessing/Data preprocessing_opt/data_preprocessing.py`
+        `DL_Energy_Power_regression/Data preprocessing/Data preprocessing_opt/data_preprocessing.py`
     - 💾 Output: Data will be saved in `~DL_Energy_Power_regression/saved_datasets/preprocessing`
 
 3. **🧠 Run the Transformer**
     - Train the Transformer to analyze the attention scores of the features
     - Train and test the Transformer by running python file preferably on a cluster:<br>
-    `~/DL_Energy_Power_regression/Deep Learning/Transformer/Transformer_opt/transformer.py`
+    `DL_Energy_Power_regression/Deep Learning/Transformer/Transformer_opt/transformer.py`
     - 💾 After training, `attention_predictions_mappings.pt` will be saved in: <br>
-    `~\DL_Energy_Power_regression_MT\Deep Learning\Transformer_opt\model_output`
-    - 📁 Move the `attention_predictions_mappings.pt` to `~\DL_Energy_Power_regression_MT\saved_DL_model_outputs\Transformer`
+    `DL_Energy_Power_regression_MT/Deep Learning/Transformer_opt/model_output`
+    - 📁 Move the `attention_predictions_mappings.pt` to `DL_Energy_Power_regression_MT/saved_DL_model_outputs/Transformer`
 
 4. **📊 Run the Attention & Performance Analysis**
    - ⚠️ Before running the analysis, make sure that the Hierarchical Transformer <br>
